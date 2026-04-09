@@ -58,17 +58,14 @@ table {
 
 .button-color-uno {
   background-color: #0E68F6;
-  border-radius: 8px;
 }
 
 .button-color-due {
   background-color: #FF8700;
-  border-radius: 8px;
 }
 
 .button-color-tre {
   background-color: #4CAF50;
-  border-radius: 8px;
 }
 
 /*mappa per i margini*/
@@ -266,11 +263,18 @@ img {
   display: block;
   max-width: 100%;
   width: 300px;
-  margin-top: -30px;
+  margin-top: 75px;
   margin-bottom: -150px;
   position: relative;
   z-index: 10;
   border-radius: 20px;
+}
+
+.button {
+  border-radius: 8px;
+  color: white;
+  margin-top: 24px;
+  padding: 16px;
 }
 
 /*mappa per le dimensioni*/

@@ -10,3 +10,10 @@
     align-items: center;
     line-height: 1.5rem;
 }
+
+@mixin button {
+    border-radius: 8px;
+    color: $text-color;
+    margin-top: 24px;
+    padding: 16px;
+}
