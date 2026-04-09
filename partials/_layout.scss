@@ -1,0 +1,34 @@
+nav {
+    background-color: $navbar-color;
+    @include space-between;
+}
+
+ul {
+    display: flex;
+}
+
+.hero {
+    background-color: $navbar-color;
+    @include display-flex;
+    overflow: visible;
+}
+
+h1 {
+    color: $h1-color;
+    line-height: 2rem;
+}
+
+.text-container {
+width: 40%;
+}
+
+img {
+    display: block; 
+  max-width: 100%; 
+  width: 300px;   
+  margin-top: -30px; 
+  margin-bottom: -150px;
+  position: relative; 
+  z-index: 10;        
+  border-radius: 20px; 
+}

@@ -1,0 +1,31 @@
+/*mappa per le dimensioni*/
+$font-sizes: (
+    "xs": 0.75rem,  
+  "sm": 0.875rem, 
+  "md": 1rem,     
+  "lg": 1.25rem, 
+  "xl": 1.5rem,  
+  "xxl": 2rem    
+);
+
+@each $name, $value in $font-sizes {
+    .fs-#{$name}{
+        font-size: $value;
+    }
+}
+
+/*mappa per i pesi*/
+
+$font-weights: (
+    "light": 300,
+  "regular": 400,
+  "medium": 500,
+  "semibold": 600,
+  "bold": 800
+);
+
+@each $name, $value in $font-weights {
+    .fw-#{$name} {
+        font-weight: $value;
+    }
+}

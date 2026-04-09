@@ -1,0 +1,27 @@
+$navbar-color:#640FC5;
+$h1-color: #28064F;
+$text-color: white;
+$button-color-uno: #0E68F6;
+$button-color-due:#FF8700;
+$button-color-tre: #4CAF50;
+$logo-color: #000000;
+
+
+.text-color {
+    color: $text-color;
+}
+
+.button-color-uno {
+    background-color: $button-color-uno;
+    border-radius: 8px;
+}
+
+.button-color-due {
+    background-color: $button-color-due;
+    border-radius: 8px;
+}
+
+.button-color-tre {
+    background-color: $button-color-tre;
+    border-radius: 8px;
+}
